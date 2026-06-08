@@ -1,4 +1,4 @@
-## Hi, I'm Thet Wai Htun. In my capacity as a Digital Manager and Web Editor, I am committed to leveraging this Vibe Tour to develop the essential applications required for my work.
+## Hi, I'm Thet Wai Htun. In my capacity as a Web Editor & Freelance Graphic Designer, I am committed to leveraging this Vibe Tour to develop the essential applications required for my work.
 
 <!--
 **thetwaihtun05/thetwaihtun05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
